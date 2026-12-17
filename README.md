@@ -1,5 +1,7 @@
 # Challenge 001: Build Your Own wc Tool
 
+> Part of the [Coding Challenges index](https://github.com/jdluu/Coding-Challenges).
+
 > Status: in progress. `src/main.rs` is a partial draft: it parses the flags and counts bytes and lines, but it does not compile yet and `-w` / `-m` are not implemented.
 
 ## Requirements
